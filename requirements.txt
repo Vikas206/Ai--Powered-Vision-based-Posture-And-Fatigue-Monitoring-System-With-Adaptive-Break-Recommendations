@@ -1,0 +1,13 @@
+
+opencv-python
+mediapipe
+numpy
+pandas
+scikit-learn
+joblib
+tensorflow==2.15.0
+streamlit
+streamlit-webrtc
+matplotlib
+fpdf
+python-docx
